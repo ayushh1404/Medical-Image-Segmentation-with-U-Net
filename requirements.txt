@@ -1,0 +1,29 @@
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Image processing & augmentations
+opencv-python>=4.8.0
+albumentations>=1.4.0
+scikit-image>=0.21.0
+Pillow>=10.0.0
+
+# Medical image formats (NIfTI, DICOM)
+nibabel>=5.1.0
+pydicom>=2.4.0
+SimpleITK>=2.3.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+tqdm>=4.66.0
+
+# Experiment tracking (optional but useful)
+tensorboard>=2.14.0
+
+# (Optional) MONAI framework for medical imaging
+monai>=1.3.0

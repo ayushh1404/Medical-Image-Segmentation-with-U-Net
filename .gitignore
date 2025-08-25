@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual environment
+venv/
+ENV/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+.notebooks/
+
+# Data (raw + processed)
+data/
+outputs/
+runs/
+checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
